@@ -89,7 +89,7 @@ const STORY = {
       text: 'An actual plan, with a time and everything. It is a Christmas miracle. What are you doing?',
       choices: [
         { label: 'Singing every single word', next: 'calendar' },
-        { label: 'Making something cute', next: 'sparkle' },
+        { label: 'Making something cute', next: 'clay' },
         { label: 'Robes. Silence. Goodbye.', next: 'robe' },
       ],
     },
@@ -105,14 +105,14 @@ const STORY = {
       ],
     },
 
-    sparkle: {
-      scene: 'tree',
-      title: 'The tree wants your necklace.',
-      text: 'It is wearing forty ornaments and it is still jealous. What have you got on?',
+    clay: {
+      scene: 'snowman',
+      title: 'The snowman took up pottery.',
+      text: 'It is going badly. He needs backup, and also hands. When are you free?',
       choices: [
-        { label: 'Gold, dainty, layered', next: 'charms' },
-        { label: 'Silver, a little chunky', next: 'charms' },
-        { label: 'Every charm I own', next: 'charms' },
+        { label: 'A weeknight, after work', next: 'pottery' },
+        { label: 'Saturday, all afternoon', next: 'pottery' },
+        { label: 'Sunday, very wholesome', next: 'pottery' },
       ],
     },
 
@@ -137,7 +137,7 @@ const STORY = {
     beauty: { kind: 'thing', title: 'The Viral Haul', text: 'A box of the beauty stuff your For You page will not stop talking about, picked for you.', image: '' },
     cozy: { kind: 'thing', title: 'The Reunion Special', text: 'A full reality TV night in a box: big blanket, comfy set, good snacks. Drama not included.', image: '' },
     broadway: { kind: 'experience', title: 'Broadway, Baby', text: 'You are going to see & Juliet, a whole musical of pop songs you already know by heart.', image: '' },
-    charms: { kind: 'experience', title: 'The Charm Bar', text: 'A class where you design your own charm necklace and wear it home. Compliments start immediately.', image: '' },
+    pottery: { kind: 'experience', title: 'Main Character Pottery', text: 'A class at the pottery wheel. You will make something wonky, love it, and never stop talking about it.', image: '' },
     spa: { kind: 'experience', title: 'A Day of Nothing', text: 'Saunas, hot pools and zero notifications. The group chat will survive without you.', image: '' },
   },
 
