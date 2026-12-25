@@ -65,6 +65,9 @@ h1:focus, h2:focus { outline: none; }
 #stage {
   position: relative;
   display: flex;
+  /* Anything sliding past the edge would widen the page and make phones change zoom. */
+  overflow: hidden;
+  overflow: clip;
   min-height: 100vh;
   min-height: 100dvh;
   padding: calc(112px + env(safe-area-inset-top)) var(--gutter) calc(28px + env(safe-area-inset-bottom));
@@ -294,6 +297,26 @@ h1:focus, h2:focus { outline: none; }
   #stage { padding-top: calc(100px + env(safe-area-inset-top)); padding-bottom: 20px; }
   .choices { gap: 10px; }
   .tag, .tag span { min-height: 60px; }
+}
+
+@media (max-height: 600px) and (max-width: 640px) {
+  #stage { padding-top: calc(92px + env(safe-area-inset-top)); padding-bottom: 14px; }
+  .corner { top: calc(46px + env(safe-area-inset-top)); }
+  .page { gap: 92px; }
+  .words h1 { font-size: 38px; }
+  .words h2 { font-size: 28px; }
+  .words p { margin-top: 8px; font-size: 17px; line-height: 1.35; }
+  .choices { gap: 8px; }
+  .tag { font-size: 18px; }
+  .tag, .tag span { min-height: 54px; }
+  .tag span { padding-block: 6px; }
+  .card { padding-bottom: 52px; }
+  .card.thing { padding-top: 60px; }
+  .card h2 { font-size: 34px; }
+  .card p { font-size: 17px; }
+  .card .names { margin-top: 14px; }
+  .opened .present { --w: 160px; }
+  .report { min-height: 56px; margin-top: 10px; }
 }
 
 /* Phones held sideways */
