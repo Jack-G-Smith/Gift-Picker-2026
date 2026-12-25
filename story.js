@@ -13,7 +13,7 @@ const STORY = {
 
     // true = the first gift she opens is final: no "Start over", and reloading shows the same gift.
     // To clear it while testing, add ?reset to the end of the link.
-    lockFirstGift: false,
+    lockFirstGift: true,
   },
 
   intro: {
