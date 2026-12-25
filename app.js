@@ -101,7 +101,7 @@
     return el('div', { className: 'words' }, heading, body);
   }
 
-  const introPage = () => el('div', { className: 'page' },
+  const introPage = () => el('div', { className: 'page intro' },
     words('h1', intro.title, intro.text),
     el('div', { className: 'choices' }, tag(intro.button, 0, () => { Sound.shake(); go([]); })));
 

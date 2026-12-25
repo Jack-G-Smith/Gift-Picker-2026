@@ -181,6 +181,11 @@ h1:focus, h2:focus { outline: none; }
   transform: translateX(calc(var(--dir, 1) * -90px));
   transition: transform .4s ease-in, opacity .34s ease-in;
 }
+/* The first screen sets the phone's zoom, so nothing on it may start off to the side. */
+.intro .words > *, .intro .choices > * { animation-name: settle; }
+@keyframes settle {
+  from { opacity: 0; transform: translateY(18px); }
+}
 @keyframes arrive {
   from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 60px)); }
 }
