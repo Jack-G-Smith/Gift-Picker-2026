@@ -89,7 +89,7 @@ const STORY = {
       text: 'An actual plan, with a time and everything. It is a Christmas miracle. What are you doing?',
       choices: [
         { label: 'Singing every single word', next: 'calendar' },
-        { label: 'Making something cute', next: 'scent' },
+        { label: 'Making something cute', next: 'sparkle' },
         { label: 'Robes. Silence. Goodbye.', next: 'robe' },
       ],
     },
@@ -105,14 +105,14 @@ const STORY = {
       ],
     },
 
-    scent: {
+    sparkle: {
       scene: 'tree',
-      title: 'You walk into the party.',
-      text: 'Heads turn. Someone whispers "what is she wearing?" What do they smell?',
+      title: 'The tree wants your necklace.',
+      text: 'It is wearing forty ornaments and it is still jealous. What have you got on?',
       choices: [
-        { label: 'Clean sheets, expensive candle', next: 'perfume' },
-        { label: 'Vanilla, basically dessert', next: 'perfume' },
-        { label: 'Something mysterious', next: 'perfume' },
+        { label: 'Gold, dainty, layered', next: 'charms' },
+        { label: 'Silver, a little chunky', next: 'charms' },
+        { label: 'Every charm I own', next: 'charms' },
       ],
     },
 
@@ -137,7 +137,7 @@ const STORY = {
     beauty: { kind: 'thing', title: 'The Viral Haul', text: 'A box of the beauty stuff your For You page will not stop talking about, picked for you.', image: '' },
     cozy: { kind: 'thing', title: 'The Reunion Special', text: 'A full reality TV night in a box: big blanket, comfy set, good snacks. Drama not included.', image: '' },
     broadway: { kind: 'experience', title: 'Broadway, Baby', text: 'You are going to see & Juliet, a whole musical of pop songs you already know by heart.', image: '' },
-    perfume: { kind: 'experience', title: 'Your Own Perfume', text: 'A class where you blend a signature scent from scratch. You also get to name it. Choose wisely.', image: '' },
+    charms: { kind: 'experience', title: 'The Charm Bar', text: 'A class where you design your own charm necklace and wear it home. Compliments start immediately.', image: '' },
     spa: { kind: 'experience', title: 'A Day of Nothing', text: 'Saunas, hot pools and zero notifications. The group chat will survive without you.', image: '' },
   },
 
