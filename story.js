@@ -88,20 +88,20 @@ const STORY = {
       title: 'The group chat made a plan.',
       text: 'An actual plan, with a time and everything. It is a Christmas miracle. What are you doing?',
       choices: [
-        { label: 'Singing every single word', next: 'calendar' },
+        { label: 'Singing every single word', next: 'show' },
         { label: 'Making something cute', next: 'clay' },
         { label: 'Robes. Silence. Goodbye.', next: 'robe' },
       ],
     },
 
-    calendar: {
+    show: {
       scene: 'signpost',
-      title: 'Santa sent a calendar invite.',
-      text: 'He marked it "high importance" and there is no agenda. When can you make it?',
+      title: 'Santa has an extra ticket.',
+      text: 'He is wearing a cape and he will be humming. Which one are you seeing?',
       choices: [
-        { label: 'A weeknight, right after work', next: 'broadway' },
-        { label: 'Saturday, all dressed up', next: 'broadway' },
-        { label: 'Sunday, home by dinner', next: 'broadway' },
+        { label: 'Maybe Happy Ending', next: 'broadway' },
+        { label: 'Operation Mincemeat', next: 'broadway' },
+        { label: 'Hadestown', next: 'broadway' },
       ],
     },
 
@@ -136,7 +136,7 @@ const STORY = {
     bag: { kind: 'thing', title: 'The It Bag', text: 'A weekender bag in your exact era, for every night the last train home is simply not happening.', image: '' },
     beauty: { kind: 'thing', title: 'The Viral Haul', text: 'A box of the beauty stuff your For You page will not stop talking about, picked for you.', image: '' },
     cozy: { kind: 'thing', title: 'The Reunion Special', text: 'A full reality TV night in a box: big blanket, comfy set, good snacks. Drama not included.', image: '' },
-    broadway: { kind: 'experience', title: 'Broadway, Baby', text: 'You are going to see & Juliet, a whole musical of pop songs you already know by heart.', image: '' },
+    broadway: { kind: 'experience', title: 'Broadway, Baby', text: 'Jack is taking you to the show you just picked. Humming is allowed. Singing is under review.', image: '' },
     pottery: { kind: 'experience', title: 'Main Character Pottery', text: 'A class at the pottery wheel. You will make something wonky, love it, and never stop talking about it.', image: '' },
     spa: { kind: 'experience', title: 'A Day of Nothing', text: 'Saunas, hot pools and zero notifications. The group chat will survive without you.', image: '' },
   },
